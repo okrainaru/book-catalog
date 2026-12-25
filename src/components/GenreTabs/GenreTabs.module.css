@@ -1,0 +1,7 @@
+.tabs { display: flex; gap: 22px; overflow-x: auto; padding-block: 4px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { display: inline-flex; align-items: flex-start; gap: 4px; flex-shrink: 0; padding: 4px 0; border: 0; background: transparent; color: rgba(13, 13, 18, 0.55); font: inherit; font-size: 1.1rem; font-weight: 500; cursor: pointer; }
+.tab:hover { color: var(--ink); }
+.active { color: var(--ink); font-weight: 700; }
+.count { padding: 1px 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.6); color: var(--ink); font-size: 0.7rem; font-weight: 600; }
+.active .count { background: var(--ink); color: #fff; }

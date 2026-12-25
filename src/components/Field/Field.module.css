@@ -1,0 +1,5 @@
+.field { display: flex; flex-direction: column; gap: 6px; }
+.label { font-weight: 600; font-size: 0.95rem; }
+.req { color: var(--danger); }
+.hint { font-size: 0.85rem; color: var(--muted); }
+.error { font-size: 0.85rem; color: var(--danger); font-weight: 600; }

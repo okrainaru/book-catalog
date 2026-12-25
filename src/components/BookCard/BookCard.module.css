@@ -1,0 +1,10 @@
+.card { position: relative; height: 100%; }
+.link { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.link > :first-child { transition: transform 0.2s; }
+.link:hover > :first-child { transform: translateY(-4px); }
+.card .fav { position: absolute; top: 8px; right: 8px; z-index: 1; width: 34px; height: 34px; }
+.body { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.title { font-size: 1rem; font-weight: 600; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.author { color: var(--muted); font-size: 0.9rem; overflow-wrap: anywhere; }
+.meta { margin-top: auto; padding-top: 4px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; font-size: 0.82rem; color: var(--muted); }
+.rating { color: var(--ink); font-weight: 700; white-space: nowrap; }

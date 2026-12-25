@@ -1,0 +1,5 @@
+.overlay { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 16px; background: rgba(8, 14, 16, 0.6); }
+.dialog { width: min(100%, 420px); padding: 24px; background: var(--surface); border-radius: 24px;  }
+.title { font-size: 1.3rem; }
+.text { margin-top: 8px; color: var(--muted); }
+.actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; margin-top: 20px; }

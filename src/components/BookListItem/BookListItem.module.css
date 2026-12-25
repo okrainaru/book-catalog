@@ -1,0 +1,10 @@
+.row { display: flex; align-items: flex-start; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.link { display: flex; gap: 16px; flex: 1; min-width: 0; }
+.cover { width: 72px; flex-shrink: 0; }
+.info { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.title { font-size: 1.15rem; overflow-wrap: anywhere; }
+.author { color: var(--muted); overflow-wrap: anywhere; }
+.meta { font-size: 0.85rem; color: var(--muted); }
+.rating { color: var(--ink); font-weight: 700; margin-left: 6px; white-space: nowrap; }
+.desc { margin-top: 6px; font-size: 0.92rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+@media (max-width: 560px) { .desc { display: none; } .cover { width: 56px; } .title { font-size: 1.05rem; } }

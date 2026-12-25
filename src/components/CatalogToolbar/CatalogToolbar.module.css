@@ -1,0 +1,8 @@
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.toolbar :global(.input) { background: #fff; }
+.search { flex: 1 1 240px; }
+.sort { flex: 0 1 200px; }
+@media (max-width: 480px) {
+  .search { flex: 1 1 100%; }
+  .sort { flex: 1 1 100%; }
+}

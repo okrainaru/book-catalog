@@ -1,0 +1,40 @@
+.top { display: flex; flex-direction: column; gap: 14px; }
+.searchForm { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.searchInput { flex: 1 1 240px; background: #fff; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.65);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.chip:hover { background: #fff; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 26px 18px; }
+.card { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.info { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.author { color: var(--muted); font-size: 0.9rem; overflow-wrap: anywhere; }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; font-size: 0.82rem; color: var(--muted); margin-bottom: 8px; }
+.rating { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.info :global(.btn) { margin-top: auto; padding: 10px 14px; font-size: 0.9rem; width: 100%; }
+.info :global(.btn:disabled) { opacity: 0.72; cursor: default; }
+
+@media (max-width: 480px) {
+  .searchForm :global(.btn) { width: 100%; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+}

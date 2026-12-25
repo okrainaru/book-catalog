@@ -1,0 +1,14 @@
+.layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 40px; align-items: start; }
+.cover { position: sticky; top: 96px; }
+.genre { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--surface-2); font-weight: 600; font-size: 0.9rem; }
+.facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 20px 0 24px; padding: 16px 0; border-block: 1px solid var(--line); }
+.facts dt { font-size: 0.85rem; color: var(--muted); }
+.facts dd { font-weight: 700; font-size: 1.15rem; }
+.desc { max-width: 65ch; font-size: 1.05rem; line-height: 1.7; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 28px; }
+.similar { margin-top: 56px; }
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; gap: 24px; }
+  .cover { position: static; width: 170px; }
+}

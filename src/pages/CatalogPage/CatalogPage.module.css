@@ -1,0 +1,10 @@
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 480px) {
+  .actions { width: 100%; }
+  .actions :global(.btn) { flex: 1 1 auto; }
+}
